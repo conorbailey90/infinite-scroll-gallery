@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: grab;
+}
+
+html, body{
+    background-color: #000000;
+}
+
+
+.dragging{
+    cursor: grabbing;
+}
+
+#images {
+  width: 100%;
+  height: 100%;
+  display: inline-block;
+  white-space: nowrap;
+  position: relative;
+}
+
+.item {
+    position: absolute;
+    will-change: transform;
+    white-space: normal;
+}
+
+.item-wrapper {
+    will-change: transform;
+}
+
+.item-image {
+    overflow: hidden;
+
+}
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    will-change: transform;
+}
+
+small {
+    width: 100%;
+    display: block;
+    font-size: 8rem;
+    line-height: 1.25;
+    margin-top: 12rem;
+}
